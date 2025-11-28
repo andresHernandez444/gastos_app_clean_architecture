@@ -1,4 +1,3 @@
-00:05 +2: All tests passed!# Gestor de Gastos - Clean Architecture & Repository Pattern
 
 Este proyecto es una aplicación móvil desarrollada en Flutter siguiendo estrictamente los principios de **Clean Architecture** (Arquitectura Limpia) y el **Patrón Repository**.
 
